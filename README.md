@@ -76,15 +76,6 @@ This plugin sends data to external services only when you configure them:
 
 No data is sent to the plugin author or any vendor-operated NoteSync server. All processing runs on your WordPress site.
 
-## Development
-
-```bash
-npm install
-npm run build
-```
-
-WordPress.org still uses [`readme.txt`](readme.txt) for the plugin directory listing. This `README.md` is for GitHub.
-
 ## License
 
 GPL-2.0-or-later
