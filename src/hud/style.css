@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#notesync-hud-root {
+	pointer-events: none;
+}
+
+#notesync-hud-root .notesync-hud-shell {
+	pointer-events: auto;
+}
